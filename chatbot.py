@@ -6,8 +6,8 @@ import base64
 import os
 
 # Works both locally and on Streamlit Cloud
-st.secrets["GROQ_API_KEY"]client = Groq(api_key=api_key, timeout=60.0)
-
+api_key = st.secrets["GROQ_API_KEY"]
+client = Groq(api_key=api_key, timeout=60.0)
 st.set_page_config(page_title="ChatAI", page_icon="🤖", layout="wide")
 
 # ── Session State ────────────────────────────────────
